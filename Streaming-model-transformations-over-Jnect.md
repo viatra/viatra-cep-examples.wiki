@@ -1,0 +1,1 @@
+*The related sources are available [here](https://github.com/FTSRG/viatra-cep-examples/tree/master/jnect).*
