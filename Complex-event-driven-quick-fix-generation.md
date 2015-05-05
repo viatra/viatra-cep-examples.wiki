@@ -1,6 +1,3 @@
-CEP-driven DSE-aided Live Model Synchronization
-==========================================
-
 *The related sources are available [here](https://github.com/FTSRG/viatra-cep-examples/tree/master/quickfix).*
 
 ### Description of the scenario
