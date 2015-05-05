@@ -1,6 +1,8 @@
 CEP-driven DSE-aided Live Model Synchronization
 ==========================================
 
+*The related sources are available [here](https://github.com/FTSRG/viatra-cep-examples/tree/master/quickfix).*
+
 ### Description of the scenario
 The case study investigates a synchronization problem over live models. The synchronization process is augmented with live validation and design space exploration based quick fix generation for invalid model states. The example is motivated by [1] and [2].
 
