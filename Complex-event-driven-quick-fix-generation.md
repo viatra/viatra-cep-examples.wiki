@@ -30,10 +30,10 @@ We reuse the [domain models](https://github.com/IncQueryLabs/incquery-examples-c
 * [Deployment domain model](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/domains/org.eclipse.incquery.examples.cps.deployment)
 
 ### Original contributions of this example
-* [org.eclipse.viatra.cep.examples.sosym.tests](https://github.com/david-istvan/viatra-cep-examples/tree/master/sosym/org.eclipse.viatra.cep.examples.sosym.tests) - Test plugin to run the examples.
-* [org.eclipse.viatra.cep.examples.sosym.queries](https://github.com/david-istvan/viatra-cep-examples/tree/master/sosym/org.eclipse.viatra.cep.examples.sosym.queries) - EMF-IncQuery queries used by the IncQuery Validation Framework and further reused by the MT, CEP and DSE components of the VIATRA stack as LHS patterns of transformation rules (MT, DSE) and event triggers for query result change event patterns (CEP).
-* [org.eclipse.viatra.cep.examples.sosym.eventmodel](https://github.com/david-istvan/viatra-cep-examples/tree/master/sosym/org.eclipse.viatra.cep.examples.sosym.eventmodel) - CEP component of this demonstrator.
-* [org.eclipse.viatra.cep.examples.sosym.dse](https://github.com/david-istvan/viatra-cep-examples/tree/master/sosym/org.eclipse.viatra.cep.examples.sosym.dse) - DSE component of this demonstrator.
+* [org.eclipse.viatra.cep.examples.sosym.tests](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.tests) - Test plugin to run the examples.
+* [org.eclipse.viatra.cep.examples.sosym.queries](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.queries) - EMF-IncQuery queries used by the IncQuery Validation Framework and further reused by the MT, CEP and DSE components of the VIATRA stack as LHS patterns of transformation rules (MT, DSE) and event triggers for query result change event patterns (CEP).
+* [org.eclipse.viatra.cep.examples.sosym.eventmodel](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.eventmodel) - CEP component of this demonstrator.
+* [org.eclipse.viatra.cep.examples.sosym.dse](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.dse) - DSE component of this demonstrator.
 
 ![alt tag](https://github.com/david-istvan/david-istvan.github.io/blob/master/images/viatra/integration-new.png)
 
