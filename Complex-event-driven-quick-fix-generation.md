@@ -35,7 +35,7 @@ We reuse the [domain models](https://github.com/IncQueryLabs/incquery-examples-c
 * [org.eclipse.viatra.cep.examples.sosym.eventmodel](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.eventmodel) - CEP component of this demonstrator.
 * [org.eclipse.viatra.cep.examples.sosym.dse](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.dse) - DSE component of this demonstrator.
 
-![alt tag](https://github.com/david-istvan/david-istvan.github.io/blob/master/images/viatra/integration-new.png)
+![alt tag](https://github.com/david-istvan/david-istvan.github.io/blob/master/images/viatra/integration-new-2.png)
 
 ### References
 * [1] Hegedüs, Á., Horváth, Á., Ráth, I., Branco, M.C., Varró, D.: **Quick fix generation for DSMLs**. In: 2011 IEEE Symposium on Visual Languages and Human-Centric Computing, VL/HCC 2011, Pittsburgh, PA, USA, September 18-22, 2011, pp. 17-24 (2011). DOI 10.1109/VLHCC.2011.6070373. URL http://dx.doi.org/10.1109/VLHCC.2011.6070373
