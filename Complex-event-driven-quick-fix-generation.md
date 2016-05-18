@@ -26,8 +26,8 @@ In the case study, the following use cases have to be addressed:
 
 **Domain models**
 We reuse the [domain models](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/domains) from the [EMF-IncQuery CPS Demonstrator](https://github.com/IncQueryLabs/incquery-examples-cps):
-* [CPS domain model](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/domains/org.eclipse.incquery.examples.cps.model)
-* [Deployment domain model](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/domains/org.eclipse.incquery.examples.cps.deployment)
+* [CPS domain model](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/domains/org.eclipse.viatra.examples.cps.model)
+* [Deployment domain model](https://github.com/IncQueryLabs/incquery-examples-cps/tree/master/domains/org.eclipse.viatra.examples.cps.deployment)
 
 ### Original contributions of this example
 * [org.eclipse.viatra.cep.examples.sosym.tests](https://github.com/ftsrg/viatra-cep-examples/tree/master/quickfix/org.eclipse.viatra.cep.examples.sosym.tests) - Test plugin to run the examples.
